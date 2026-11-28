@@ -66,8 +66,46 @@ extract_all_modules_drm_pack() {
 
   [ -n "${DRMPACK}" ] || return 0
   echo "all-modules: extracting drm pack ${DRMPACK}"
-  if ! gunzip -c "${DRMPACK}" | tar xf - -C /lib/modules/ 2>/dev/null; then
+  if ! tar -tzf "${DRMPACK}" 2>/dev/null | grep -qxE '(\./)?drm\.ko'; then
+    echo "all-modules: DRM pack has no drm.ko; conflict handling disabled"
+    return 1
+  fi
+  if ! (set -o pipefail; gunzip -c "${DRMPACK}" | tar xf - -C /lib/modules/ 2>/dev/null); then
     echo "<3>[TCRP] all-modules: drm pack extraction FAILED (${DRMPACK})" > /dev/kmsg
+    return 1
+  fi
+
+  # Only the 24 audited 4.4.302 combinations are eligible. A loaded drm
+  # provider is not a reason to keep the duplicate hdmi.ko on disk; the exact
+  # companion DRM hash is checked below. Do not try to unload hdmi if it is
+  # already active, because it may have consumers.
+  [ "${LINUX_VER}" = "4.4.302" ] || return 0
+  case "${DSM_VER}" in 7.2|7.3|7.4) ;; *) return 0 ;; esac
+  case "${TARGET_PLATFORM}" in
+    broadwell|broadwellnk) _drm_sha=735b488f29ce033b24263548c155aeeff80394e2ebdc89dcecbc28a9b8c5f5f9 ;;
+    broadwellnkv2) _drm_sha=f25e523cb6fceddecd4ccb943c34a8718798c573819ddbdd049c2233a76b5009 ;;
+    broadwellntbap) _drm_sha=548b57c1cdc6e98c07404cc49bd516796908070245d7327fab93fd5dc32b67ed ;;
+    denverton) _drm_sha=03e7eb64ee3552aec7fbc2851aa82d4e9689815bbd8bf4c77861aff68ae4c3f9 ;;
+    purley) _drm_sha=dc7f768141f51b47596e97781134bbe7fbc1fe3314d853e3ad2259c6a2787e72 ;;
+    r1000|v1000) _drm_sha=2d4184611fddd4b280ab0a527b9ab7204224e6fe50ad3a70c2bb8ab1869e5642 ;;
+    *) return 0 ;;
+  esac
+  if grep -qE '^hdmi ' /proc/modules 2>/dev/null; then
+    echo "all-modules: HDMI conflict handling skipped: hdmi already loaded; reboot required"
+    return 0
+  fi
+  if [ -x /usr/sbin/busybox-static ]; then
+    _drm_actual="$(/usr/sbin/busybox-static sha256sum /lib/modules/drm.ko 2>/dev/null | awk '{print $1}')"
+  elif command -v sha256sum >/dev/null 2>&1; then
+    _drm_actual="$(sha256sum /lib/modules/drm.ko 2>/dev/null | awk '{print $1}')"
+  else
+    echo "all-modules: HDMI conflict handling skipped: SHA-256 unavailable"
+    return 0
+  fi
+  if [ "${_drm_actual}" = "${_drm_sha}" ] && [ -f /lib/modules/hdmi.ko ]; then
+    rm -f /lib/modules/hdmi.ko && echo "all-modules: removed conflicting hdmi.ko for verified DRM pack"
+  else
+    echo "all-modules: HDMI conflict handling skipped: DRM hash mismatch or hdmi absent"
   fi
 }
 
