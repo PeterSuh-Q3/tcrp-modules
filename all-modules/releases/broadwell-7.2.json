@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "broadwell-7.2-4.4.302.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/broadwell-7.2-4.4.302.tgz",
-      "sha256": "1ab1b0e4609ee964c2adc3df82f581e430ac12676a16cd12224c563648265757",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/broadwell-7.2-4.4.302.tgz",
+      "sha256": "999a01cdd2f0edf5192c59aef2c20fbc98559c9216643176c123caccc3b097c9",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },
@@ -33,8 +33,8 @@
     },
     {
       "name": "broadwell-7.2-4.4.302-drm.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/broadwell-7.2-4.4.302-drm.tgz",
-      "sha256": "3dbd00e753a93166d4207419dd6b7e622f8b333de1e45d01cdbe025488901c63",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/broadwell-7.2-4.4.302-drm.tgz",
+      "sha256": "5c05677c44b9bc789121f9829c76943db9a982c573cb0ced41391460bfd34aef",
       "packed": false
     }
   ],

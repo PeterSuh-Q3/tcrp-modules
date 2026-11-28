@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "geminilakenk-7.4-5.10.55.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/geminilakenk-7.4-5.10.55.tgz",
-      "sha256": "cccbba11f178811e28c4179c1434688ab249e57631b6d56dbcd38b963c21a6e2",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/geminilakenk-7.4-5.10.55.tgz",
+      "sha256": "96c8831dd20fdda482c723a67bf31486ae118704f9ea49ca15e0441f21f4545e",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },
@@ -33,8 +33,8 @@
     },
     {
       "name": "geminilakenk-7.4-5.10.55-drm.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/geminilakenk-7.4-5.10.55-drm.tgz",
-      "sha256": "5b2855981e2f8959e13c212101a4644fb80f85aa91f49dcca139d1cfb6f66c8c",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/geminilakenk-7.4-5.10.55-drm.tgz",
+      "sha256": "ed1edcd12e93b19f0d71cbed95cc5261ba600a9f9deb40ce4590224fb4c61b6f",
       "packed": false
     }
   ],

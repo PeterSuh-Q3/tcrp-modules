@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "geminilake-6.2-4.4.59.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/geminilake-6.2-4.4.59.tgz",
-      "sha256": "c19dca4d4060707d24979f32a8b5fa1dd74159420ffc69e4f62cfed7a2de55f2",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/geminilake-6.2-4.4.59.tgz",
+      "sha256": "ee7dc41add2f67110feec06cd8d871335b532d0edc8dc6a219f95a5a37ecc592",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },

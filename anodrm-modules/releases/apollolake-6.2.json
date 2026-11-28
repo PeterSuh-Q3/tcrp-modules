@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "apollolake-6.2-4.4.59.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/apollolake-6.2-4.4.59.tgz",
-      "sha256": "61d0646a6364937d988b73a53e27f75658cbc09fc8a15ca31de8b2ae30adc7d3",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/apollolake-6.2-4.4.59.tgz",
+      "sha256": "7e671c3935b951aa9c4dc798b175d904b52d30652bbe23b4fc5d0cac0d34341c",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },

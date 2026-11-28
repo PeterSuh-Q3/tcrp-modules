@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "cedarview-6.2-3.10.105.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/cedarview-6.2-3.10.105.tgz",
-      "sha256": "7a35f4c4080e70a7f8854d00fe415fe11d97bfc00aea474ee3e6604af2da0b6b",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/cedarview-6.2-3.10.105.tgz",
+      "sha256": "31b24c92a060e6eca97ef464536c4418f46594e8f596aa8d5593f4596de79748",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },

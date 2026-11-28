@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "apollolake-7.1-4.4.180.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/apollolake-7.1-4.4.180.tgz",
-      "sha256": "285dce73d01a2ee8230d3f3edac00b8cf5a1ea615be875b711c89d9f3989f1b4",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/apollolake-7.1-4.4.180.tgz",
+      "sha256": "e939e0612999b7e8cd5343d9c42891ff07aedbcb63845378c706adb1cb61e042",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },
@@ -27,8 +27,8 @@
     },
     {
       "name": "apollolake-7.1-4.4.180-drm.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/apollolake-7.1-4.4.180-drm.tgz",
-      "sha256": "0dd2288ed0341aa6884006a24bef51e15e8d80e599f3b66bbc66ec8f58d5f473",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/apollolake-7.1-4.4.180-drm.tgz",
+      "sha256": "7076c7ebc0dc666d3623b9a4bbc76a426b434351bda2f3f41e84f63b6ed391a5",
       "packed": false
     }
   ],

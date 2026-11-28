@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "broadwellntbap-7.0-4.4.180.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/broadwellntbap-7.0-4.4.180.tgz",
-      "sha256": "116ba3ebc78619f32ed51445035c822c6870abc107b00063d30aa0a1b7c9bc60",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/broadwellntbap-7.0-4.4.180.tgz",
+      "sha256": "502942f32677488ef66c33d2d26456555171df80872b4dd902f8dbbf1e9a309a",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },

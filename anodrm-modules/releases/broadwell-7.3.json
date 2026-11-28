@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "broadwell-7.3-4.4.302.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/broadwell-7.3-4.4.302.tgz",
-      "sha256": "065c374fcd40b90642d7063bac38b525dc648403e93da76ab99ac3ff6168ef85",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/broadwell-7.3-4.4.302.tgz",
+      "sha256": "1d801c29b4cddc2e222d22a61ca70e5453e09f75afdcc382d02c2adc8195dd5f",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },

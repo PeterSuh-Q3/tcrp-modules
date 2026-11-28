@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "icelaked-7.4-5.10.55.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/icelaked-7.4-5.10.55.tgz",
-      "sha256": "5fb053a1d597c2d8c5e90dcf47bbba781fa8ceed5f891973f408cf0eed5691db",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/icelaked-7.4-5.10.55.tgz",
+      "sha256": "aa4cfc64c9f9ab6562a86774fcf6b678b439d9c093b7159c6a85d208d9843980",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },

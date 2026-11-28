@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "bromolow-6.2-3.10.105.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/bromolow-6.2-3.10.105.tgz",
-      "sha256": "b5b62f107b81f5b4c7092793bbb1c591ef05c7d5c1fbadada1fd33fb2f7aff96",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/bromolow-6.2-3.10.105.tgz",
+      "sha256": "d18a5218e0b87d6aac901c7e9cd68d0c655a979240ddffa2891f80e17c909ab8",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },

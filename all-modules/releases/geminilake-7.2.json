@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "geminilake-7.2-4.4.302.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/geminilake-7.2-4.4.302.tgz",
-      "sha256": "a718c22fd1e8e8a1f8259a03b7cf9bb5842d4b1668d6fe56a8e8c2abf3b65aa8",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/geminilake-7.2-4.4.302.tgz",
+      "sha256": "a986b1d11041ceb43490606f80b9759fce54daa4edcd4a7f659047729448f652",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },
@@ -33,8 +33,8 @@
     },
     {
       "name": "geminilake-7.2-4.4.302-drm.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/geminilake-7.2-4.4.302-drm.tgz",
-      "sha256": "d0ffbc05d1a063208312645314422890880648b49250ede16390686a05c003da",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/geminilake-7.2-4.4.302-drm.tgz",
+      "sha256": "1b63efa286b1aaffe2e7befa121ee9b6b16ff1a6d67bdc8e848bdd8673dc05d2",
       "packed": false
     }
   ],

@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "purley-7.0-4.4.180.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/purley-7.0-4.4.180.tgz",
-      "sha256": "0a235b0babb1a42b4fa9fd570b119783cd130006b5d6c31e6ee3d0ad28768e5f",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/purley-7.0-4.4.180.tgz",
+      "sha256": "a794ea27ebd7cf2be5910937e2bf868cb63167fbf9b86807f9a25beebe0db90a",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },

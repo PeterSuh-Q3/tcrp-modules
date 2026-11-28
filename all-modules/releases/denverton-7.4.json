@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "denverton-7.4-4.4.302.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/denverton-7.4-4.4.302.tgz",
-      "sha256": "809813dc77d3dbc85731d929265727a7e557f265856cd08487fb56b1a1b3c168",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/denverton-7.4-4.4.302.tgz",
+      "sha256": "f21375f44390948bdff88e1573b78e452ad23ac38eace6bb1f57c479c04e5f96",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },
@@ -33,8 +33,8 @@
     },
     {
       "name": "denverton-7.4-4.4.302-drm.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/denverton-7.4-4.4.302-drm.tgz",
-      "sha256": "5cc845c0761e431c7552984cb2c504d21d2d81b61743365b94d8d6211e58979c",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/denverton-7.4-4.4.302-drm.tgz",
+      "sha256": "753014cb180cd3449a44b40c95a94b3a7d2093331258d975e8f13d3af1af7e0e",
       "packed": false
     }
   ],

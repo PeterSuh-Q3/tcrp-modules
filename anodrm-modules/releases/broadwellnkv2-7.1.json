@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "broadwellnkv2-7.1-4.4.180.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/broadwellnkv2-7.1-4.4.180.tgz",
-      "sha256": "30908e30a8b680ee236652aebb2c8f6df6e865f657fb42c4398e61c6bb878806",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/broadwellnkv2-7.1-4.4.180.tgz",
+      "sha256": "3cb9c979438808e3cfc310eba62433595c9c29489db1e229d33accaed846acb6",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },

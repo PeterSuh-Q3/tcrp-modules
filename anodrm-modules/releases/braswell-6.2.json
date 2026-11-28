@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "braswell-6.2-3.10.105.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/braswell-6.2-3.10.105.tgz",
-      "sha256": "8bc91ebdfaf55a478d4dd54597d7dbb5e58d6039af24661a642608bace7d5e1b",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/braswell-6.2-3.10.105.tgz",
+      "sha256": "199c0c9e98eeb5dc41d52fc32b6deb75659108d0eb2996285edab773b8639be0",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },

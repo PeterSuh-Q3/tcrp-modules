@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "v1000nk-7.4-5.10.55.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/v1000nk-7.4-5.10.55.tgz",
-      "sha256": "aaace66a4e63965203056e69db298db698f47273d5498e9d05e3101e46c3849c",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/v1000nk-7.4-5.10.55.tgz",
+      "sha256": "8c6c96f72bb85238d166ac691283c2dd28ed54f503d19cc4ed34b601cfc50b32",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },

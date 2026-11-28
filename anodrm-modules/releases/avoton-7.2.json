@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "avoton-7.2-3.10.108.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/avoton-7.2-3.10.108.tgz",
-      "sha256": "c0aaef55f720de6767d267b5f9d59061f21bbb24b20f889ba5b4cc1423dfff97",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/avoton-7.2-3.10.108.tgz",
+      "sha256": "400bbd7b421cf171d8f4c589318330eb948ae5fabb97e65a4962b6980ee00dd9",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },

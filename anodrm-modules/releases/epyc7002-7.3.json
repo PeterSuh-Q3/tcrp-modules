@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "epyc7002-7.3-5.10.55.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/epyc7002-7.3-5.10.55.tgz",
-      "sha256": "bcb2daa7909d70092aa4a78caaaf1f180e3af0b261853adc3424f39e3429aa7b",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/epyc7002-7.3-5.10.55.tgz",
+      "sha256": "b7e13cedfe7d4aaa4a148dee948a48cf79fd5a78d7987a5771027ab2ab822d4c",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },

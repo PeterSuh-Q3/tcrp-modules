@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "r1000-7.2-4.4.302.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/r1000-7.2-4.4.302.tgz",
-      "sha256": "3bbf275afc53d0bc98d72d085f4bdc4e750621a7ff6bc70ce309e9459d88ac11",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/r1000-7.2-4.4.302.tgz",
+      "sha256": "6b65ab36eba28cad2f3602dd0609c47f4ab49f5dcf895db0a5f392cbd65bd26e",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },

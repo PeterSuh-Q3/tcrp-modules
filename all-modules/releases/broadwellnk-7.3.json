@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "broadwellnk-7.3-4.4.302.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/broadwellnk-7.3-4.4.302.tgz",
-      "sha256": "b56484017cf8c4247505b36463209a44b3ecd79567dc53b5a604b7f7b2108657",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/broadwellnk-7.3-4.4.302.tgz",
+      "sha256": "820380f89e4a9b317925ce20140d9c8bb1594ba8762b123813da2b1a79fd67e9",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },
@@ -33,8 +33,8 @@
     },
     {
       "name": "broadwellnk-7.3-4.4.302-drm.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/broadwellnk-7.3-4.4.302-drm.tgz",
-      "sha256": "493f13d841d66de1f9a2f0f7c2626c6bf901d9ff9bdd2784a35f0a31d07dbcec",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/broadwellnk-7.3-4.4.302-drm.tgz",
+      "sha256": "538020a473d0eda3409edff25c5abb6655fb0d982d0531d3bb2d25a716134623",
       "packed": false
     }
   ],

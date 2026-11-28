@@ -3,13 +3,13 @@
   "files": [
     {
       "name": "broadwellnk-6.2-4.4.59.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/broadwellnk-6.2-4.4.59.tgz",
-      "sha256": "30fc71270affd31db7ec3e18c47f283fc7fc71e0892e15ed5c4a09de8fba5119",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/broadwellnk-6.2-4.4.59.tgz",
+      "sha256": "60022c95493b325c6edccf358c31987c70baf2ec06058d8e0132fa6b3c5cdebf",
       "packed": false
     },
     {
       "name": "firmware.tgz",
-      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.25/firmware.tgz",
+      "url": "https://github.com/PeterSuh-Q3/tcrp-modules/releases/download/26.11.29/firmware.tgz",
       "sha256": "787164b14e25763bc34f99ed7b1622e1a80075fdf769d310736401a7147ed05b",
       "packed": false
     },
