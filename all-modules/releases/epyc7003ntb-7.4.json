@@ -22,13 +22,13 @@
     {
       "name": "firmwarei915.tgz",
       "url": "https://raw.githubusercontent.com/PeterSuh-Q3/tcrp-modules/main/firmware/common/firmwarei915.tgz",
-      "sha256": "443c13a6f5d474251b3750b8bcbceea21fb9998595287bb750b7bf4f9199ca8e",
+      "sha256": "fbdc9ed96ca26b3acf4e54a0452725e2414d2861f0b171c7506d512d708caeb0",
       "packed": false
     },
     {
       "name": "firmwareamdgpu.tgz",
       "url": "https://raw.githubusercontent.com/PeterSuh-Q3/tcrp-modules/main/firmware/common/firmwareamdgpu.tgz",
-      "sha256": "c24525d644dbcd8dc7c5777be7223ca8c5236d2487314dd3810a223f7dcc6225",
+      "sha256": "eba2bc33f976c46441ebcc66989d8cdb3e7e4fe4a0b95ee80bdcb9884321e4e2",
       "packed": false
     }
   ],
