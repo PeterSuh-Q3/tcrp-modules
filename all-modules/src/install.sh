@@ -477,6 +477,30 @@ if [ "${1}" = "modules" ]; then
     fi
   else
     # PML's main pack is already expanded into this initrd at build time.
+    WIFI_PACK_ACTIVE=0
+    if [ -f /addons/wifi-modules.pack ]; then
+      WIFI_NAME="$(awk -F= '$1=="filename" {print $2; exit}' /addons/wifi-modules.pack)"
+      WIFI_SHA="$(awk -F= '$1=="sha256" {print $2; exit}' /addons/wifi-modules.pack)"
+      WIFI_FW_SHA="$(awk -F= '$1=="firmware_sha256" {print $2; exit}' /addons/wifi-modules.pack)"
+      WIFI_EXPECTED="${TARGET_PLATFORM}-${DSM_VER}-${LINUX_VER}-wifi.tgz"
+      if [ "$WIFI_NAME" != "$WIFI_EXPECTED" ] ||
+         ! echo "$WIFI_SHA" | grep -Eq '^[0-9a-f]{64}$' ||
+         ! echo "$WIFI_FW_SHA" | grep -Eq '^[0-9a-f]{64}$' ||
+         [ ! -x /usr/sbin/busybox-static ] || [ ! -s "/addons/$WIFI_NAME" ] || [ ! -s /addons/firmwarewifi.tgz ]; then
+        echo "<3>[TCRP] Wi-Fi pack marker or assets invalid" > /dev/kmsg
+        exit 1
+      fi
+      if [ "$(/usr/sbin/busybox-static sha256sum "/addons/$WIFI_NAME" | awk '{print $1}')" != "$WIFI_SHA" ] ||
+         [ "$(/usr/sbin/busybox-static sha256sum /addons/firmwarewifi.tgz | awk '{print $1}')" != "$WIFI_FW_SHA" ] ||
+         ! tar -tzf "/addons/$WIFI_NAME" >/dev/null 2>&1 || ! tar -tzf /addons/firmwarewifi.tgz >/dev/null 2>&1; then
+        echo "<3>[TCRP] Wi-Fi pack verification failed" > /dev/kmsg
+        exit 1
+      fi
+      mkdir -p /lib/modules /lib/firmware || exit 1
+      tar -xzf "/addons/$WIFI_NAME" -C /lib/modules && tar -xzf /addons/firmwarewifi.tgz -C /lib/firmware || exit 1
+      WIFI_PACK_ACTIVE=1
+      echo "all-modules:PML Wi-Fi modules and firmware overlaid: $WIFI_NAME"
+    fi
     # Overlay the optional detour pack before dependency generation and late
     # copies this combined tree into DSM's persistent root.
     if [ -f /addons/detourbmi2.pack ]; then
@@ -512,7 +536,7 @@ if [ "${1}" = "modules" ]; then
     # dependency metadata for both overlays.
     extract_all_modules_drm_pack
     extract_all_modules_i915_firmware
-    if [ -f /addons/detourbmi2.pack ] || [ -n "${DRMPACK}" ]; then
+    if [ -f /addons/detourbmi2.pack ] || [ -n "${DRMPACK}" ] || [ "$WIFI_PACK_ACTIVE" = 1 ]; then
       [ -f /lib/modules/modules.order ] || : > /lib/modules/modules.order
       [ -f /lib/modules/modules.builtin ] || : > /lib/modules/modules.builtin
       /usr/sbin/depmod -a || exit 1
