@@ -482,7 +482,13 @@ if [ "${1}" = "modules" ]; then
       WIFI_NAME="$(awk -F= '$1=="filename" {print $2; exit}' /addons/wifi-modules.pack)"
       WIFI_SHA="$(awk -F= '$1=="sha256" {print $2; exit}' /addons/wifi-modules.pack)"
       WIFI_FW_SHA="$(awk -F= '$1=="firmware_sha256" {print $2; exit}' /addons/wifi-modules.pack)"
-      WIFI_EXPECTED="${TARGET_PLATFORM}-${DSM_VER}-${LINUX_VER}-wifi.tgz"
+      WIFI_VARIANT="$(awk -F= '$1=="variant" {print $2; exit}' /addons/wifi-modules.pack)"
+      WIFI_VARIANT="${WIFI_VARIANT:-wifi}"
+      case "$WIFI_VARIANT" in
+        wifi|wifi-intel|wifi-intel-legacy) ;;
+        *) echo "<3>[TCRP] Invalid Wi-Fi variant" > /dev/kmsg; exit 1 ;;
+      esac
+      WIFI_EXPECTED="${TARGET_PLATFORM}-${DSM_VER}-${LINUX_VER}-${WIFI_VARIANT}.tgz"
       if [ "$WIFI_NAME" != "$WIFI_EXPECTED" ] ||
          ! echo "$WIFI_SHA" | grep -Eq '^[0-9a-f]{64}$' ||
          ! echo "$WIFI_FW_SHA" | grep -Eq '^[0-9a-f]{64}$' ||
@@ -497,9 +503,10 @@ if [ "${1}" = "modules" ]; then
         exit 1
       fi
       mkdir -p /lib/modules /lib/firmware || exit 1
+      rm -f /lib/modules/iwlwifi.ko /lib/modules/iwlmvm.ko /lib/modules/iwldvm.ko /lib/modules/compat.ko
       tar -xzf "/addons/$WIFI_NAME" -C /lib/modules && tar -xzf /addons/firmwarewifi.tgz -C /lib/firmware || exit 1
       WIFI_PACK_ACTIVE=1
-      echo "all-modules:PML Wi-Fi modules and firmware overlaid: $WIFI_NAME"
+      echo "all-modules:PML Wi-Fi modules and firmware overlaid: $WIFI_NAME ($WIFI_VARIANT)"
     fi
     # Overlay the optional detour pack before dependency generation and late
     # copies this combined tree into DSM's persistent root.
@@ -590,6 +597,10 @@ elif [ "${1}" = "late" ]; then
         echo "${CURRENT_FP}" > "${META_FILE}"
     fi
 
+    if [ -f /addons/wifi-modules.pack ]; then
+      rm -f "${MODULES_DIR}/iwlwifi.ko" "${MODULES_DIR}/iwlmvm.ko" \
+        "${MODULES_DIR}/iwldvm.ko" "${MODULES_DIR}/compat.ko"
+    fi
     ${CP} -rpf "${SRC_MODULES}/"* "${MODULES_DIR}" \
         || { echo "ERROR: module copy failed!"; exit 1; }
 
@@ -660,6 +671,15 @@ elif [ "${1}" = "late" ]; then
   #fi
 
   [ ! -d /tmpRoot/lib/firmware ] && mkdir /tmpRoot/lib/firmware
+  if [ -f /addons/wifi-modules.pack ] && [ -f /addons/firmwarewifi.tgz ]; then
+    WIFI_FW_SHA="$(awk -F= '$1=="firmware_sha256" {print $2; exit}' /addons/wifi-modules.pack)"
+    if [ ! -x /usr/sbin/busybox-static ] || ! echo "$WIFI_FW_SHA" | grep -Eq '^[0-9a-f]{64}$' ||
+       [ "$(/usr/sbin/busybox-static sha256sum /addons/firmwarewifi.tgz | awk '{print $1}')" != "$WIFI_FW_SHA" ]; then
+      echo "ERROR: Wi-Fi firmware verification failed" >&2
+      exit 1
+    fi
+    tar -xzf /addons/firmwarewifi.tgz -C /tmpRoot/lib/firmware || exit 1
+  fi
   if [ -f /exts/all-modules/firmware.tgz ]; then
     gunzip -c /exts/all-modules/firmware.tgz | tar xvf - -C /tmpRoot/lib/firmware/ >/dev/null 2>&1 \
       || echo "Firmware extraction failed" >&2
