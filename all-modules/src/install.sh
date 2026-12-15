@@ -566,7 +566,9 @@ if [ "${1}" = "modules" ]; then
           WIFI_MODPROBE_CONF=""
           if [ "$WIFI_VARIANT" = wifi-intel ] &&
              grep -q ' T devm_led_classdev_register_ext$' /proc/kallsyms; then
-            WIFI_MODPROBE_CONF="$(mktemp /tmp/mshell-led-modprobe.XXXXXX)" || exit 1
+            umask 077
+            WIFI_MODPROBE_CONF="/tmp/mshell-led-modprobe.$$"
+            ( set -C; : > "$WIFI_MODPROBE_CONF" ) || exit 1
             trap 'rm -f "$WIFI_MODPROBE_CONF"' EXIT
             printf 'install led_class /bin/true\n' > "$WIFI_MODPROBE_CONF" || exit 1
             /usr/sbin/modprobe -C "$WIFI_MODPROBE_CONF" "$WIFI_OPMODE"
