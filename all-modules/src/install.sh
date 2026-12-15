@@ -548,6 +548,24 @@ if [ "${1}" = "modules" ]; then
       [ -f /lib/modules/modules.builtin ] || : > /lib/modules/modules.builtin
       /usr/sbin/depmod -a || exit 1
     fi
+    # Intel's firmware callback requests the opmode asynchronously.  Explicitly
+    # load the selected opmode after depmod so DSM does not rely on that request.
+    if [ "$WIFI_PACK_ACTIVE" = 1 ]; then
+      WIFI_OPMODE=""
+      case "$WIFI_VARIANT" in
+        wifi-intel) WIFI_OPMODE=iwlmvm ;;
+        wifi-intel-legacy) WIFI_OPMODE=iwldvm ;;
+      esac
+      if [ -n "$WIFI_OPMODE" ]; then
+        if [ ! -s "/lib/modules/${WIFI_OPMODE}.ko" ]; then
+          echo "<3>[TCRP] Missing Wi-Fi opmode: $WIFI_OPMODE" > /dev/kmsg
+        elif /usr/sbin/modprobe "$WIFI_OPMODE"; then
+          echo "all-modules:PML Wi-Fi opmode loaded: $WIFI_OPMODE"
+        else
+          echo "<3>[TCRP] Wi-Fi opmode modprobe failed: $WIFI_OPMODE" > /dev/kmsg
+        fi
+      fi
+    fi
   fi
 
 elif [ "${1}" = "late" ]; then
