@@ -559,7 +559,21 @@ if [ "${1}" = "modules" ]; then
       if [ -n "$WIFI_OPMODE" ]; then
         if [ ! -s "/lib/modules/${WIFI_OPMODE}.ko" ]; then
           echo "<3>[TCRP] Missing Wi-Fi opmode: $WIFI_OPMODE" > /dev/kmsg
-        elif /usr/sbin/modprobe "$WIFI_OPMODE"; then
+        elif (
+          # Some DSM kernels already export the LED class API, but depmod
+          # also selects a duplicate led-class. Skip only that provider
+          # for this invocation; retain normal modprobe dependency handling.
+          WIFI_MODPROBE_CONF=""
+          if [ "$WIFI_VARIANT" = wifi-intel ] &&
+             grep -q ' T devm_led_classdev_register_ext$' /proc/kallsyms; then
+            WIFI_MODPROBE_CONF="$(mktemp /tmp/mshell-led-modprobe.XXXXXX)" || exit 1
+            trap 'rm -f "$WIFI_MODPROBE_CONF"' EXIT
+            printf 'install led_class /bin/true\n' > "$WIFI_MODPROBE_CONF" || exit 1
+            /usr/sbin/modprobe -C "$WIFI_MODPROBE_CONF" "$WIFI_OPMODE"
+          else
+            /usr/sbin/modprobe "$WIFI_OPMODE"
+          fi
+        ); then
           echo "all-modules:PML Wi-Fi opmode loaded: $WIFI_OPMODE"
         else
           echo "<3>[TCRP] Wi-Fi opmode modprobe failed: $WIFI_OPMODE" > /dev/kmsg
